@@ -1,7 +1,29 @@
-import React from 'react';
+"use client";
+import React, { useState } from 'react';
 import Link from 'next/link';
 
+const faqs = [
+  {
+    question: "Nước hoa Floraison có phải là hàng chính hãng không?",
+    answer: "Tất cả sản phẩm tại Floraison đều được nhập khẩu chính ngạch hoặc phân phối trực tiếp từ nhà sản xuất."
+  },
+  {
+    question: "Làm sao để nước hoa lưu hương lâu hơn?",
+    answer: "Theo các chuyên gia về mùi hương, bạn nên xịt nước hoa lên các điểm mạch đập như cổ, cổ tay, sau gáy. Tránh chà xát mạnh sau khi xịt vì sẽ làm vỡ các phân tử hương. Có thể thoa một lớp lotion dưỡng ẩm không mùi trước khi xịt để da giữ hương tốt hơn."
+  },
+  {
+    question: "Floraison có cửa hàng trải nghiệm trực tiếp không?",
+    answer: "Hiện tại Floraison có Flagship Store tại trung tâm Hà Nội (Quận Hoàn Kiếm) và TP.HCM (Quận 1). Tại đây, bạn có thể trực tiếp trải nghiệm toàn bộ các mùi hương trong không gian thiết kế độc bản."
+  },
+  {
+    question: "Nếu nhận hàng bị vỡ hoặc lỗi vòi xịt thì sao?",
+    answer: "Bạn vui lòng quay lại video unbox sản phẩm. Nếu có bất kỳ lỗi nào từ phía nhà sản xuất hoặc do quá trình vận chuyển (nứt vỡ, hỏng vòi xịt), chúng tôi sẽ lập tức đổi sản phẩm mới miễn phí 100% trong vòng 7 ngày."
+  }
+];
+
 export default function PoliciesPage() {
+  const [openIndex, setOpenIndex] = useState<number>(0);
+
   return (
     <main className="pt-32 pb-20 flex-1 w-full">
       {/* Hero Section */}
@@ -128,32 +150,30 @@ export default function PoliciesPage() {
         {/* FAQ Section */}
         <section className="scroll-mt-32 border-t border-outline-variant/10 pt-32 max-w-5xl mx-auto" id="faq">
           <h2 className="font-headline text-4xl text-center text-primary mb-16">Câu hỏi thường gặp</h2>
-          <div className="max-w-3xl mx-auto space-y-6">
-            
-            <div className="group border-b border-outline-variant/10 pb-6">
-              <button className="w-full flex justify-between items-center text-left">
-                <span className="font-bold text-lg text-on-background font-headline">Nước hoa Floraison có phải là hàng chính hãng không?</span>
-                <span className="material-symbols-outlined text-primary group-hover:rotate-45 transition-transform" data-icon="add">add</span>
-              </button>
-              <div className="mt-4 text-secondary leading-relaxed hidden group-focus:block font-body">
-                Tất cả sản phẩm tại Floraison đều được nhập khẩu chính ngạch hoặc phân phối trực tiếp từ nhà sản xuất. Chúng tôi cam kết hoàn tiền 200% nếu phát hiện hàng giả.
+          <div className="max-w-3xl mx-auto flex flex-col gap-6">
+            {faqs.map((faq, index) => (
+              <div key={index} className="group border-b border-outline-variant/10 pb-6">
+                <button 
+                  onClick={() => setOpenIndex(openIndex === index ? -1 : index)}
+                  className="w-full flex justify-between items-center text-left"
+                >
+                  <span className={`font-bold text-lg font-headline transition-colors duration-300 ${openIndex === index ? "text-primary" : "text-on-background hover:text-primary"}`}>
+                    {faq.question}
+                  </span>
+                  <span 
+                    className={`material-symbols-outlined text-primary transition-transform duration-300 ${openIndex === index ? 'rotate-45' : ''}`}
+                    data-icon="add"
+                  >add</span>
+                </button>
+                <div 
+                  className={`transition-all duration-300 ease-in-out overflow-hidden ${openIndex === index ? 'max-h-96 opacity-100 mt-4' : 'max-h-0 opacity-0 mt-0'}`}
+                >
+                  <p className="text-secondary leading-relaxed font-body">
+                    {faq.answer}
+                  </p>
+                </div>
               </div>
-            </div>
-            
-            <div className="group border-b border-outline-variant/10 pb-6">
-              <button className="w-full flex justify-between items-center text-left">
-                <span className="font-bold text-lg text-on-background font-headline">Làm sao để nước hoa lưu hương lâu hơn?</span>
-                <span className="material-symbols-outlined text-primary" data-icon="add">add</span>
-              </button>
-            </div>
-            
-            <div className="group border-b border-outline-variant/10 pb-6">
-              <button className="w-full flex justify-between items-center text-left">
-                <span className="font-bold text-lg text-on-background font-headline">Floraison có cửa hàng trải nghiệm trực tiếp không?</span>
-                <span className="material-symbols-outlined text-primary" data-icon="add">add</span>
-              </button>
-            </div>
-
+            ))}
           </div>
         </section>
       </div>
