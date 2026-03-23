@@ -52,6 +52,10 @@ export default function AdminSidebar() {
       </div>
       
       <div className="border-t border-outline-variant/10 pt-6">
+        <Link href="/" className="flex items-center text-secondary py-2 px-8 hover:text-primary transition-colors">
+          <span className="material-symbols-outlined mr-3" data-icon="storefront">storefront</span>
+          <span className="font-label text-[11px] tracking-widest uppercase">{t('common.goHome') || 'Storefront'}</span>
+        </Link>
         <Link href="#" className="flex items-center text-secondary py-2 px-8 hover:text-primary transition-colors">
           <span className="material-symbols-outlined mr-3" data-icon="settings">settings</span>
           <span className="font-label text-[11px] tracking-widest uppercase">{t('admin.settings') || 'Settings'}</span>
