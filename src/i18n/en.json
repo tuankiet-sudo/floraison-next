@@ -1,0 +1,91 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "errorTitle": "Something went wrong",
+    "errorMessage": "The system encountered an unexpected issue. Our engineering team has been notified.",
+    "retry": "Try again",
+    "goHome": "Return Home",
+    "search": "Search..."
+  },
+  "nav": {
+    "products": "Products",
+    "collections": "Collections",
+    "bestSeller": "Best Seller",
+    "blog": "Journal",
+    "about": "About Us",
+    "profile": "Profile"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Cart is empty",
+    "continueShopping": "Continue shopping",
+    "subtotal": "Subtotal",
+    "checkout": "Checkout",
+    "viewCart": "View Cart",
+    "addToCart": "Add to Cart"
+  },
+  "home": {
+    "heroSubtitle": "Symphony of Vietnamese Nature",
+    "heroTag": "New Scents 2024",
+    "heroTitle1": "Journey",
+    "heroTitle2": "of The",
+    "heroTitle3": "Notes",
+    "heroDesc": "Each Floraison perfume bottle is a story distilled from morning dew on Fansipan peak and night jasmine in heritage lands, creating a unique olfactory space.",
+    "exploreNow": "Explore Now",
+    "viewCollection": "View Collection",
+    "quote": "\"An invisible piece of art.\"",
+    "topNote": "Top Note: Bergamot",
+    "scrollDown": "Scroll Down",
+    "heritage": "Our Heritage",
+    "featuredColl": "Featured",
+    "featuredCollItalic": "Collections",
+    "featuredDesc": "Each scent line is a distinct chapter, inspired by quiet moments in the bustling city, distilling the essence of Vietnam's heaven and earth.",
+    "viewAll": "View all collections",
+    "discoverDet": "Discover Details",
+    "editorial": "Editorial Corner",
+    "readMore": "Read more",
+    "policies": {
+      "authentic": "100% Authentic",
+      "authenticDesc": "Guaranteed origin for every product in our collection.",
+      "shipping": "Nationwide Delivery",
+      "shippingDesc": "Free shipping for orders over 2.000.000 VND.",
+      "gift": "Premium Gifting",
+      "giftDesc": "Artistic wrapping and handwritten cards upon request.",
+      "support": "Expert Consultation",
+      "supportDesc": "Our fragrance expert team is available 24/7."
+    }
+  },
+  "products": {
+    "subtitle": "The Olfactory Gallery",
+    "title": "Product Catalog",
+    "filter": "Filter",
+    "priceRange": "Price Range",
+    "priceUnder1M": "Under 1.000.000 VND",
+    "price1MTo3M": "1.000.000 - 3.000.000 VND",
+    "priceOver3M": "Over 3.000.000 VND",
+    "brand": "Brand",
+    "type": "Product Type",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "unisex": "Unisex",
+    "apply": "Apply",
+    "showing": "Showing 24 Floraison products",
+    "sort": "Sort by:",
+    "sortNewest": "Newest",
+    "sortAZ": "Name: A - Z",
+    "sortPriceAsc": "Price: Low to High",
+    "sortPriceDesc": "Price: High to Low"
+  },
+  "admin": {
+    "panel": "Admin Panel",
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "blogs": "Blogs",
+    "analytics": "Analytics",
+    "newCollection": "New Collection",
+    "settings": "Settings",
+    "logout": "Logout"
+  }
+}

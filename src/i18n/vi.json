@@ -1,0 +1,91 @@
+{
+  "common": {
+    "loading": "Đang tải...",
+    "errorTitle": "Đã có lỗi xảy ra",
+    "errorMessage": "Hệ thống gặp sự cố trong quá trình xử lý. Đội ngũ kỹ thuật đã được thông báo.",
+    "retry": "Thử lại",
+    "goHome": "Về trang chủ",
+    "search": "Tìm kiếm..."
+  },
+  "nav": {
+    "products": "Sản Phẩm",
+    "collections": "Bộ Sưu Tập",
+    "bestSeller": "Best Seller",
+    "blog": "Tạp Chí",
+    "about": "Giới Thiệu",
+    "profile": "Tài Khoản"
+  },
+  "cart": {
+    "title": "Giỏ hàng",
+    "empty": "Giỏ hàng trống",
+    "continueShopping": "Tiếp tục mua sắm",
+    "subtotal": "Tạm tính",
+    "checkout": "Tiến hành thanh toán",
+    "viewCart": "Xem giỏ hàng",
+    "addToCart": "Thêm vào giỏ"
+  },
+  "home": {
+    "heroSubtitle": "Bản giao hưởng của thiên nhiên Việt",
+    "heroTag": "Hương Sắc Mới 2024",
+    "heroTitle1": "Hành Trình",
+    "heroTitle2": "của Những",
+    "heroTitle3": "Nốt Hương",
+    "heroDesc": "Mỗi chai nước hoa Floraison là một chương truyện được chắt lọc từ sương sớm trên đỉnh Fansipan và hương hoa nhài đêm tại các vùng di sản, kiến tạo một không gian khứu giác độc bản.",
+    "exploreNow": "Khám Phá Ngay",
+    "viewCollection": "Xem bộ sưu tập",
+    "quote": "\"Một tác phẩm nghệ thuật vô hình.\"",
+    "topNote": "Hương Đầu: Cam Bergamot",
+    "scrollDown": "Kéo Xuống",
+    "heritage": "Our Heritage",
+    "featuredColl": "Bộ Sưu Tập",
+    "featuredCollItalic": "Tiêu Biểu",
+    "featuredDesc": "Mỗi dòng hương là một chương truyện riêng biệt, được lấy cảm hứng từ những khoảnh khắc tĩnh lặng giữa lòng đô thị nhộn nhịp, chắt lọc tinh hoa từ đất trời Việt Nam.",
+    "viewAll": "Xem tất cả bộ sưu tập",
+    "discoverDet": "Khám phá chi tiết",
+    "editorial": "Góc Editorial",
+    "readMore": "Đọc tiếp",
+    "policies": {
+      "authentic": "Chính Hãng 100%",
+      "authenticDesc": "Cam kết nguồn gốc xuất xứ rõ ràng cho từng sản phẩm trong bộ sưu tập.",
+      "shipping": "Giao Hàng Toàn Quốc",
+      "shippingDesc": "Miễn phí vận chuyển cho các đơn hàng từ 2.000.000đ trở lên.",
+      "gift": "Quà Tặng Cao Cấp",
+      "giftDesc": "Hỗ trợ gói quà nghệ thuật và thiệp viết tay theo yêu cầu cá nhân.",
+      "support": "Tư Vấn Chuyên Sâu",
+      "supportDesc": "Đội ngũ chuyên gia mùi hương luôn sẵn sàng hỗ trợ bạn 24/7."
+    }
+  },
+  "products": {
+    "subtitle": "The Olfactory Gallery",
+    "title": "Danh Mục Sản Phẩm",
+    "filter": "Bộ lọc",
+    "priceRange": "Khoảng Giá",
+    "priceUnder1M": "Dưới 1.000.000đ",
+    "price1MTo3M": "1.000.000đ - 3.000.000đ",
+    "priceOver3M": "Trên 3.000.000đ",
+    "brand": "Thương Hiệu",
+    "type": "Loại Sản Phẩm",
+    "gender": "Giới Tính",
+    "male": "Nam",
+    "female": "Nữ",
+    "unisex": "Unisex",
+    "apply": "Áp dụng",
+    "showing": "Hiển thị 24 sản phẩm của Floraison",
+    "sort": "Sắp xếp:",
+    "sortNewest": "Mới Nhất",
+    "sortAZ": "Tên: A - Z",
+    "sortPriceAsc": "Giá: Thấp đến Cao",
+    "sortPriceDesc": "Giá: Cao đến Thấp"
+  },
+  "admin": {
+    "panel": "Admin Panel",
+    "dashboard": "Tổng Quan",
+    "products": "Sản Phẩm",
+    "orders": "Đơn Hàng",
+    "blogs": "Blog",
+    "analytics": "Phân Tích",
+    "newCollection": "Bộ Sưu Tập Mới",
+    "settings": "Cài Đặt",
+    "logout": "Đăng Xuất"
+  }
+}

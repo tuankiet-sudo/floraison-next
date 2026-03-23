@@ -1,0 +1,40 @@
+
+> floraison-next@0.1.0 build
+> next build
+
+▲ Next.js 16.2.1 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.3s
+  Running TypeScript ...
+  Finished TypeScript in 2.0s ...
+  Collecting page data using 20 workers ...
+  Generating static pages using 20 workers (0/16) ...
+  Generating static pages using 20 workers (4/16) 
+  Generating static pages using 20 workers (8/16) 
+  Generating static pages using 20 workers (12/16) 
+✓ Generating static pages using 20 workers (16/16) in 349ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ƒ /_not-found
+├ ƒ /about
+├ ƒ /admin
+├ ƒ /admin/analytics
+├ ƒ /admin/blogs
+├ ƒ /admin/orders
+├ ƒ /admin/orders/[id]
+├ ƒ /blog
+├ ƒ /blog/[slug]
+├ ƒ /cart
+├ ƒ /checkout
+├ ƒ /login
+├ ƒ /policies
+├ ƒ /products
+├ ƒ /products/[slug]
+└ ƒ /profile
+
+
+ƒ  (Dynamic)  server-rendered on demand
+
